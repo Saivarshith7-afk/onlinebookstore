@@ -13,7 +13,7 @@
         /* General styles */
         body {
             font-family: 'Roboto', sans-serif;
-            background-color: #f4f4f4;
+            background-color: #fff0f5;
             color: #333;
             margin: 0;
             padding: 0;
@@ -30,7 +30,7 @@
             text-align: center;
             font-size: 2em;
             margin: 40px 0 20px 0;
-            color: #4CAF50;
+            color: #d63384;
         }
 
         .book-container {
@@ -88,7 +88,7 @@
         .book-card a,
         .add-to-cart-btn {
             padding: 8px 15px;
-            background-color: #4CAF50;
+            background-color: #ff80aa;
             color: white;
             text-decoration: none;
             font-weight: bold;
@@ -100,17 +100,12 @@
 
         .book-card a:hover,
         .add-to-cart-btn:hover {
-            background-color: #45a049;
+            background-color: #d63384;
             transform: translateY(-2px);
         }
 
-        .add-to-cart-btn {
-            background-color: #ff9800;
-        }
-
-        .add-to-cart-btn:hover {
-            background-color: #fb8c00;
-        }
+        .add-to-cart-btn { background-color: #ff9ac2 }
+        .add-to-cart-btn:hover { background-color: #ff6ea9 }
     </style>
     <!-- Adding JavaScript for Add to Cart functionality -->
   <script>
@@ -153,6 +148,7 @@
 
 </head>
 <body>
+<%@ include file="backButton.jsp" %>
     <div class="header">
         <% 
             // Check if the "username" session attribute is set

@@ -165,6 +165,7 @@
 %>
 
 <body>
+<%@ include file="backButton.jsp" %>
 
     <header>
         <h1>Book Details</h1>

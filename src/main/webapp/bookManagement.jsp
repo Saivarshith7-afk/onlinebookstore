@@ -53,7 +53,7 @@
         }
 
         th {
-            background-color: #3c8dbc;
+            background-color: #ff9ac2;
             color: white;
         }
 
@@ -115,6 +115,7 @@
     </style>
 </head>
 <body>
+<%@ include file="backButton.jsp" %>
   <h2>Books in Database</h2>
    
     <%

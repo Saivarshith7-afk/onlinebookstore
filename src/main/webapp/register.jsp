@@ -76,6 +76,7 @@
     </script>
 </head>
 <body>
+<%@ include file="backButton.jsp" %>
     <div class="container">
         <h2>Create an Account</h2>
         <!-- Add onsubmit attribute to call validateForm before submission -->

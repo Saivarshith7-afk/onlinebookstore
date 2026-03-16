@@ -14,7 +14,7 @@
         }
         
         footer {
-            background: linear-gradient(135deg, #4CAF50, #2C6B2F);
+            background: linear-gradient(135deg, #ffc0cb, #ffb6d5);
             color: #ffffff;
             text-align: center;
             padding: 30px 20px;
@@ -54,7 +54,7 @@
         }
 
         footer .social-icons a:hover {
-            color: #FFD700; /* Gold color */
+            color: #d63384;
         }
 
         footer .social-icons a i {

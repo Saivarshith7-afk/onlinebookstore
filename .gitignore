@@ -1,0 +1,13 @@
+/.dev/
+/.metadata/
+/.settings/
+/logs/
+/temp/
+/work/
+/target/
+/build/
+**/*.log
+*.zip
+*.war
+*.jar
+

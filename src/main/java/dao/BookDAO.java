@@ -122,38 +122,34 @@ public class BookDAO {
     // Search books by title, author, or price
     public static List<Book> searchBooks(String title, String author, Double price) {
         List<Book> books = new ArrayList<>();
-        String sql = "SELECT * FROM books WHERE (title ILIKE ? OR ? IS NULL) AND (author ILIKE ? OR ? IS NULL) AND (price = ? OR ? IS NULL)";
-        
+        String sql = "SELECT * FROM books WHERE (? IS NULL OR title LIKE ?) AND (? IS NULL OR author LIKE ?) AND (? IS NULL OR price = ?)";
         try (Connection conn = DatabaseConnection.getConnection();
              PreparedStatement pstmt = conn.prepareStatement(sql)) {
-            
-            // Set title parameter with a wildcard if it's not null, otherwise set it to null for SQL to handle
-            pstmt.setString(1, title != null ? "%" + title + "%" : null);
-            pstmt.setString(2, title);
-
-            // Set author parameter with a wildcard if it's not null, otherwise set it to null for SQL to handle
-            pstmt.setString(3, author != null ? "%" + author + "%" : null);
-            pstmt.setString(4, author);
-
-            // Set price parameter if it's not null; otherwise, set it to null
-            pstmt.setObject(5, price);
-            pstmt.setObject(6, price);
-
+            pstmt.setString(1, title);
+            pstmt.setString(2, title != null ? "%" + title + "%" : null);
+            pstmt.setString(3, author);
+            pstmt.setString(4, author != null ? "%" + author + "%" : null);
+            if (price == null) {
+                pstmt.setObject(5, null);
+                pstmt.setObject(6, null);
+            } else {
+                pstmt.setDouble(5, price);
+                pstmt.setDouble(6, price);
+            }
             ResultSet rs = pstmt.executeQuery();
             while (rs.next()) {
                 Book book = new Book(
-                    rs.getInt("book_id"),
-                    rs.getString("title"),
-                    rs.getString("author"),
-                    rs.getDouble("price"),
-                    rs.getInt("stock")
+                        rs.getInt("book_id"),
+                        rs.getString("title"),
+                        rs.getString("author"),
+                        rs.getDouble("price"),
+                        rs.getInt("stock")
                 );
                 books.add(book);
             }
         } catch (SQLException e) {
             e.printStackTrace();
         }
-        
         return books;
     }
 }

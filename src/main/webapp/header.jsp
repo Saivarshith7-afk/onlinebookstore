@@ -17,11 +17,11 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(0, 0, 0, 0.1));
+            background: linear-gradient(135deg, #ffc0cb, #ffe4e9);
             padding: 20px 0;
             width: 100%;
-            backdrop-filter: blur(8px); /* Adds blur effect */
-            position: relative; /* For positioning the login and register buttons absolutely */
+            backdrop-filter: blur(8px);
+            position: relative;
         }
 
         header h1 {
@@ -38,7 +38,7 @@
         }
 
         nav a {
-            color: #333333;
+            color: #b30059;
             text-decoration: none;
             font-size: 1.2em;
             font-weight: 500;
@@ -48,7 +48,7 @@
         }
 
         nav a:hover {
-            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            background: linear-gradient(135deg, #ff80aa, #ffb6d5);
             color: #ffffff;
             transform: translateY(-2px);
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
@@ -66,7 +66,7 @@
         /* Login button style */
         .login-btn, .register-btn {
             padding: 12px 24px;
-            background-color: #007bff;
+            background-color: #ff80aa;
             color: white;
             font-size: 1.2em;
             border-radius: 5px;
@@ -76,7 +76,7 @@
         }
 
         .login-btn:hover, .register-btn:hover {
-            background-color: #0056b3;
+            background-color: #d63384;
             transform: translateY(-3px);
         }
     </style>

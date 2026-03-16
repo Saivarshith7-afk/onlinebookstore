@@ -10,7 +10,7 @@
         /* Global Styles */
         body {
             font-family: 'Arial', sans-serif;
-            background-color: #f4f7f6;
+            background-color: #fff0f5;
             margin: 0;
             padding: 0;
         }
@@ -51,7 +51,7 @@
         }
 
         input[type="text"]:focus, input[type="number"]:focus {
-            border-color: #4CAF50;
+            border-color: #ff80aa;
             outline: none;
         }
 
@@ -59,7 +59,7 @@
             width: 50%;
             padding: 10px;
             font-size: 14px;
-            background-color: #4CAF50;
+            background-color: #ff80aa;
             color: white;
             border: none;
             border-radius: 5px;
@@ -69,14 +69,14 @@
         }
 
         button[type="submit"]:hover {
-            background-color: #45a049;
+            background-color: #d63384;
         }
 
         .back-button {
             display: inline-block;
             margin-top: 20px;
             text-decoration: none;
-            background-color: #007BFF;
+            background-color: #ff9ac2;
             color: white;
             padding: 8px 12px;
             border-radius: 5px;
@@ -86,13 +86,14 @@
         }
 
         .back-button:hover {
-            background-color: #0056b3;
+            background-color: #ff6ea9;
         }
 
     </style>
 </head>
 
 <body>
+<%@ include file="backButton.jsp" %>
     <h2>Add New Book</h2>
     <div class="container">
         <form action="AddBookServlet" method="post">

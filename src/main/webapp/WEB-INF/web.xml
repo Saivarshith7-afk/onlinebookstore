@@ -128,5 +128,8 @@
     <url-pattern>/home</url-pattern>
 </servlet-mapping>
 
+    <listener>
+        <listener-class>dao.DatabaseInitializer</listener-class>
+    </listener>
 
 </web-app>

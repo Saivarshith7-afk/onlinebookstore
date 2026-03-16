@@ -85,6 +85,7 @@
     </style>
 </head>
 <body>
+<%@ include file="backButton.jsp" %>
 
     <div class="container">
         <h1>Update Book</h1>

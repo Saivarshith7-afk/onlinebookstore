@@ -10,7 +10,7 @@
         /* General Styles */
         body {
             font-family: 'Open Sans', sans-serif;
-            background-color: #f0f4f8;
+            background-color: #fff0f5;
             margin: 0;
             padding: 0;
         }
@@ -46,7 +46,7 @@
         }
 
         th {
-            background-color: #3498db;
+            background-color: #ff9ac2;
             color: white;
             font-size: 16px;
         }
@@ -69,7 +69,7 @@
 
         /* Action Buttons */
         .cart-actions a, .cart-actions button {
-            background-color: #3498db;
+            background-color: #ff80aa;
             color: white;
             border: none;
             padding: 12px 25px;
@@ -81,7 +81,7 @@
         }
 
         .cart-actions a:hover, .cart-actions button:hover {
-            background-color: #2980b9;
+            background-color: #d63384;
         }
 
         .cart-actions .clear {
@@ -142,6 +142,7 @@
     </style>
 </head>
 <body>
+<%@ include file="backButton.jsp" %>
 
 <div class="container">
     <h2>Your Shopping Cart</h2>

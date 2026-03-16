@@ -53,7 +53,7 @@
         .action-buttons button {
             padding: 10px 20px;
             font-size: 16px;
-            background-color: #4CAF50;
+            background-color: #ff80aa;
             color: white;
             border: none;
             border-radius: 5px;
@@ -62,7 +62,7 @@
         }
 
         .action-buttons button:hover {
-            background-color: #45a049;
+            background-color: #d63384;
         }
 
         table {
@@ -79,7 +79,7 @@
         }
 
         th {
-            background-color: #3c8dbc;
+            background-color: #ff9ac2;
             color: white;
         }
 
@@ -100,6 +100,7 @@
 </head>
 
 <body>
+<%@ include file="backButton.jsp" %>
 
     <div class="container">
         <h1>Book Management</h1>

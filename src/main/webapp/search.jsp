@@ -12,13 +12,13 @@
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f4;
+            background-color: #fff0f5;
             color: #333;
         }
 
         h2 {
             text-align: center;
-            color: #4CAF50;
+            color: #d63384;
             padding: 20px 0;
         }
 
@@ -53,7 +53,7 @@
         }
 
         .buttons-container button {
-            background-color: #4CAF50;
+            background-color: #ff80aa;
             color: white;
             padding: 10px 20px;
             border: none;
@@ -64,7 +64,7 @@
         }
 
         .buttons-container button:hover {
-            background-color: #45a049;
+            background-color: #d63384;
         }
 
         h3 {
@@ -88,8 +88,8 @@
         }
 
         th {
-            background-color: #f2f2f2;
-            color: #4CAF50;
+            background-color: #ffe4e9;
+            color: #d63384;
         }
 
         tr:nth-child(even) {
@@ -117,8 +117,9 @@
     </style>
 </head>
 <body>
+<%@ include file="backButton.jsp" %>
     <h2>Search Books</h2>
-    <form action="search" method="get">
+    <form action="searchBook" method="get">
         <label for="title">Title:</label>
         <input type="text" name="title" id="title">
         
